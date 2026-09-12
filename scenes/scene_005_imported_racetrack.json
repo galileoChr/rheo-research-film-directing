@@ -1,0 +1,366 @@
+{
+  "scene": {
+    "id": "scene_005",
+    "name": "Imported Racetrack Sprint",
+    "fps": 24,
+    "duration_seconds": 12,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 70,
+    "floor_color": [0.26, 0.31, 0.25],
+    "grid": false
+  },
+  "imports": [
+    {
+      "id": "downloaded_racetrack",
+      "name": "Downloaded_Race_Track",
+      "path": "assets/imported/Race Track/race track.blend",
+      "material_mode": "neutral_racetrack",
+      "position": [0, 0, 0.04],
+      "rotation": [0, 0, 0],
+      "scale": [8.2, 8.2, 5.6]
+    }
+  ],
+  "lighting": {
+    "world_color": [0.42, 0.39, 0.4],
+    "key_position": [-8.0, -14.0, 11.0],
+    "key_energy": 3200,
+    "key_size": 10.0,
+    "fill_position": [13.0, -10.0, 5.0],
+    "fill_energy": 850,
+    "fill_color": [0.7, 0.8, 1.0],
+    "rim_position": [4.0, 16.0, 5.5],
+    "rim_energy": 900,
+    "rim_color": [1.0, 0.74, 0.48],
+    "extra_area_lights": [
+      {
+        "name": "Soft_Horizon_Area",
+        "position": [0.0, 21.0, 9.0],
+        "energy": 1500,
+        "size": 18.0,
+        "color": [1.0, 0.78, 0.58]
+      }
+    ]
+  },
+  "characters": [],
+  "track": {
+    "type": "imported_asset_racing_line",
+    "source_curve": "Race path",
+    "visible": false,
+    "closed": true,
+    "height_offset": -0.72,
+    "curve_resolution": 1
+  },
+  "vehicles": [
+    {
+      "id": "bike_01",
+      "name": "Hero_Red_Motorcycle",
+      "type": "motorcycle",
+      "color": [0.92, 0.02, 0.025],
+      "accent_color": [1.0, 0.82, 0.08],
+      "wheel_radius": 0.46,
+      "model_scale": 0.36,
+      "lane_offset": -0.12,
+      "start_progress": 0,
+      "start_time": 0,
+      "end_time": 12,
+      "laps": 1.04,
+      "lean_degrees": 26,
+      "key_interval_frames": 4
+    },
+    {
+      "id": "bike_02",
+      "name": "Chase_Blue_Motorcycle",
+      "type": "motorcycle",
+      "color": [0.05, 0.22, 0.9],
+      "accent_color": [0.92, 0.92, 0.95],
+      "wheel_radius": 0.44,
+      "model_scale": 0.34,
+      "lane_offset": 0.12,
+      "start_progress": -4.2,
+      "start_time": 0,
+      "end_time": 12,
+      "laps": 1.0,
+      "lean_degrees": 22,
+      "key_interval_frames": 4
+    }
+  ],
+  "props": [
+    {
+      "id": "sunset_sky_backdrop",
+      "name": "Sunset_Sky_Backdrop",
+      "primitive": "cube",
+      "position": [0.0, 31.5, 8.0],
+      "rotation": [0, 0, 0],
+      "scale": [72.0, 0.16, 16.0],
+      "color": [0.74, 0.62, 0.62]
+    },
+    {
+      "id": "distant_grass_band",
+      "name": "Distant_Grass_Band",
+      "primitive": "cube",
+      "position": [0.0, 30.9, 0.55],
+      "rotation": [0, 0, 0],
+      "scale": [72.0, 0.24, 1.1],
+      "color": [0.28, 0.43, 0.24]
+    },
+    {
+      "id": "background_building_left",
+      "name": "Background_Building_Left",
+      "primitive": "cube",
+      "position": [-18.0, 30.5, 2.45],
+      "rotation": [0, 0, 0],
+      "scale": [7.0, 0.8, 4.9],
+      "color": [0.56, 0.52, 0.51]
+    },
+    {
+      "id": "background_building_mid",
+      "name": "Background_Building_Mid",
+      "primitive": "cube",
+      "position": [0.5, 30.7, 2.1],
+      "rotation": [0, 0, 0],
+      "scale": [9.5, 0.9, 4.2],
+      "color": [0.49, 0.48, 0.47]
+    },
+    {
+      "id": "background_building_right",
+      "name": "Background_Building_Right",
+      "primitive": "cube",
+      "position": [17.0, 30.6, 2.85],
+      "rotation": [0, 0, 0],
+      "scale": [7.5, 0.85, 5.7],
+      "color": [0.59, 0.53, 0.5]
+    },
+    {
+      "id": "distant_pole_01",
+      "name": "Distant_Pole_01",
+      "primitive": "cylinder",
+      "position": [-9.0, 28.7, 4.0],
+      "rotation": [0, 0, 0],
+      "scale": [0.12, 0.12, 8.0],
+      "color": [0.18, 0.18, 0.18]
+    },
+    {
+      "id": "distant_pole_02",
+      "name": "Distant_Pole_02",
+      "primitive": "cylinder",
+      "position": [9.5, 28.7, 4.4],
+      "rotation": [0, 0, 0],
+      "scale": [0.12, 0.12, 8.8],
+      "color": [0.18, 0.18, 0.18]
+    },
+    {
+      "id": "tree_trunk_left",
+      "name": "Tree_Trunk_Left",
+      "primitive": "cylinder",
+      "position": [-26.0, 28.0, 1.1],
+      "rotation": [0, 0, 0],
+      "scale": [0.32, 0.32, 2.2],
+      "color": [0.18, 0.11, 0.07]
+    },
+    {
+      "id": "tree_crown_left",
+      "name": "Tree_Crown_Left",
+      "primitive": "sphere",
+      "position": [-26.0, 28.0, 2.7],
+      "rotation": [0, 0, 0],
+      "scale": [2.8, 2.1, 2.1],
+      "color": [0.12, 0.22, 0.1]
+    },
+    {
+      "id": "tree_trunk_right",
+      "name": "Tree_Trunk_Right",
+      "primitive": "cylinder",
+      "position": [25.5, 27.5, 1.15],
+      "rotation": [0, 0, 0],
+      "scale": [0.3, 0.3, 2.3],
+      "color": [0.18, 0.11, 0.07]
+    },
+    {
+      "id": "tree_crown_right",
+      "name": "Tree_Crown_Right",
+      "primitive": "sphere",
+      "position": [25.5, 27.5, 2.85],
+      "rotation": [0, 0, 0],
+      "scale": [2.5, 1.9, 2.0],
+      "color": [0.1, 0.2, 0.09]
+    },
+    {
+      "id": "cinema_light_tower_left",
+      "name": "Cinema_Light_Tower_Left",
+      "primitive": "cube",
+      "position": [-19.5, -6.0, 2.2],
+      "rotation": [0, 0, -8],
+      "scale": [0.25, 0.25, 4.4],
+      "color": [0.08, 0.085, 0.09]
+    },
+    {
+      "id": "cinema_light_bar_left",
+      "name": "Cinema_Light_Bar_Left",
+      "primitive": "cube",
+      "position": [-19.5, -5.5, 4.45],
+      "rotation": [0, 0, -8],
+      "scale": [2.2, 0.18, 0.18],
+      "color": [0.8, 0.92, 1.0]
+    },
+    {
+      "id": "cinema_light_tower_right",
+      "name": "Cinema_Light_Tower_Right",
+      "primitive": "cube",
+      "position": [19.0, 3.0, 2.2],
+      "rotation": [0, 0, 12],
+      "scale": [0.25, 0.25, 4.4],
+      "color": [0.08, 0.085, 0.09]
+    },
+    {
+      "id": "cinema_light_bar_right",
+      "name": "Cinema_Light_Bar_Right",
+      "primitive": "cube",
+      "position": [19.0, 3.6, 4.45],
+      "rotation": [0, 0, 12],
+      "scale": [2.4, 0.18, 0.18],
+      "color": [1.0, 0.74, 0.42]
+    },
+    {
+      "id": "finish_marker_a",
+      "name": "Finish_Marker_A",
+      "primitive": "cube",
+      "position": [-15.7, -9.6, 0.16],
+      "rotation": [0, 0, -15],
+      "scale": [0.18, 2.6, 0.08],
+      "color": [0.94, 0.94, 0.88]
+    },
+    {
+      "id": "finish_marker_b",
+      "name": "Finish_Marker_B",
+      "primitive": "cube",
+      "position": [-15.1, -9.8, 0.18],
+      "rotation": [0, 0, -15],
+      "scale": [0.18, 2.6, 0.08],
+      "color": [0.04, 0.04, 0.04]
+    }
+  ],
+  "physics": {
+    "enabled": false
+  },
+  "camera": {
+    "name": "Imported_Race_Main_Camera",
+    "lens_mm": 35,
+    "start_position": [-7.0, -19.0, 3.0],
+    "target": "bike_01"
+  },
+  "shots": [
+    {
+      "id": "shot_01_imported_track_reveal",
+      "start_time": 0,
+      "end_time": 2.8,
+      "style": "handheld_arc",
+      "arc_strength": 0.7,
+      "start_position": [-9.0, -20.0, 3.2],
+      "end_position": [-3.0, -17.5, 2.5],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.42],
+      "camera": {
+        "name": "Shot_01_Imported_Reveal_Camera",
+        "lens_mm": 32
+      },
+      "handheld": {
+        "amount": 0.035,
+        "aim_amount": 0.025,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_02_wall_speed_pass",
+      "start_time": 2.8,
+      "end_time": 5.4,
+      "style": "handheld_arc",
+      "arc_strength": -0.45,
+      "start_position": [14.5, -8.2, 1.35],
+      "end_position": [18.0, -2.6, 1.45],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.38],
+      "camera": {
+        "name": "Shot_02_Wall_Speed_Camera",
+        "lens_mm": 58
+      },
+      "handheld": {
+        "amount": 0.026,
+        "aim_amount": 0.018,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_03_high_track_geometry",
+      "start_time": 5.4,
+      "end_time": 8.1,
+      "style": "handheld_arc",
+      "arc_strength": 1.15,
+      "start_position": [7.5, -3.0, 13.5],
+      "end_position": [-6.8, 2.5, 12.0],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.34],
+      "camera": {
+        "name": "Shot_03_High_Geometry_Camera",
+        "lens_mm": 26
+      },
+      "handheld": {
+        "amount": 0.018,
+        "aim_amount": 0.012,
+        "interval_frames": 8
+      }
+    },
+    {
+      "id": "shot_04_bleacher_pan",
+      "start_time": 8.1,
+      "end_time": 10.4,
+      "style": "handheld_arc",
+      "arc_strength": -0.55,
+      "start_position": [-20.0, 5.7, 1.5],
+      "end_position": [-18.5, -2.8, 1.65],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.4],
+      "camera": {
+        "name": "Shot_04_Bleacher_Pan_Camera",
+        "lens_mm": 64
+      },
+      "handheld": {
+        "amount": 0.03,
+        "aim_amount": 0.02,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_05_finish_compression",
+      "start_time": 10.4,
+      "end_time": 12,
+      "style": "handheld_arc",
+      "arc_strength": 0.35,
+      "start_position": [-7.8, -19.0, 1.4],
+      "end_position": [-2.4, -17.4, 1.25],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.38],
+      "camera": {
+        "name": "Shot_05_Finish_Compression_Camera",
+        "lens_mm": 70
+      },
+      "handheld": {
+        "amount": 0.032,
+        "aim_amount": 0.024,
+        "interval_frames": 4
+      }
+    }
+  ],
+  "events": []
+}

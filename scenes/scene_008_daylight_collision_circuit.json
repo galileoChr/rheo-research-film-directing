@@ -1,0 +1,302 @@
+{
+  "scene": {
+    "id": "scene_008",
+    "name": "Daylight Collision Circuit",
+    "fps": 24,
+    "duration_seconds": 14,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 130,
+    "floor_color": [0.12, 0.25, 0.09],
+    "floor_material": "grass",
+    "grid": false
+  },
+  "lighting": {
+    "world_color": [0.32, 0.46, 0.68],
+    "sky": true,
+    "sky_strength": 0.8,
+    "sun_elevation": 0.78,
+    "sun_rotation": 2.1,
+    "sun": {
+      "name": "Clear_Daylight_Sun",
+      "rotation": [0.42, -0.5, -0.78],
+      "energy": 3.4,
+      "angle": 0.06,
+      "color": [1.0, 0.93, 0.8]
+    },
+    "key_position": [-24.0, -18.0, 18.0],
+    "key_energy": 1250,
+    "key_size": 18.0,
+    "fill_position": [19.0, -8.0, 10.0],
+    "fill_energy": 520,
+    "fill_color": [0.68, 0.82, 1.0],
+    "rim_position": [4.0, 28.0, 12.0],
+    "rim_energy": 740,
+    "rim_color": [1.0, 0.9, 0.72]
+  },
+  "characters": [],
+  "track": {
+    "type": "procedural_daylight_circuit",
+    "visible": true,
+    "closed": true,
+    "width": 4.3,
+    "curve_resolution": 14,
+    "barriers": true,
+    "supports": false,
+    "road_color": [0.035, 0.042, 0.047],
+    "collision": {
+      "enabled": true,
+      "debug_visible": true,
+      "road_offset": 0.04,
+      "barrier_height": 0.88,
+      "barrier_thickness": 0.18
+    },
+    "points": [
+      [-29.0, -16.0, 0.12],
+      [-20.0, -25.0, 0.12],
+      [-3.0, -28.0, 0.12],
+      [14.0, -24.0, 0.12],
+      [27.0, -14.0, 0.12],
+      [31.0, 1.0, 0.12],
+      [24.0, 15.0, 0.12],
+      [10.0, 24.0, 0.12],
+      [-7.0, 25.0, 0.12],
+      [-22.0, 18.0, 0.12],
+      [-31.0, 6.0, 0.12],
+      [-33.0, -7.0, 0.12]
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "bike_01",
+      "name": "Crimson_Lead_Motorcycle",
+      "type": "motorcycle",
+      "model_scale": 0.72,
+      "color": [0.78, 0.02, 0.015],
+      "accent_color": [0.98, 0.68, 0.06],
+      "wheel_radius": 0.46,
+      "lane_offset": -0.46,
+      "start_progress": 0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.94,
+      "lean_degrees": 19,
+      "key_interval_frames": 4
+    },
+    {
+      "id": "bike_02",
+      "name": "Cobalt_Chase_Motorcycle",
+      "type": "motorcycle",
+      "model_scale": 0.7,
+      "color": [0.015, 0.16, 0.76],
+      "accent_color": [0.76, 0.9, 1.0],
+      "wheel_radius": 0.44,
+      "lane_offset": 0.38,
+      "start_progress": -7.8,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.93,
+      "lean_degrees": 18,
+      "key_interval_frames": 4
+    }
+  ],
+  "props": [
+    {
+      "id": "coastal_backplate",
+      "name": "Bright_Coastal_Backplate",
+      "primitive": "image_backdrop",
+      "image_path": "assets/generated/bright_coastal_race_backplate.png",
+      "position": [0.0, 190.0, 85.0],
+      "scale": [600.0, 338.0],
+      "emission_strength": 0.48
+    },
+    {
+      "id": "warm_infield",
+      "name": "Warm_Infield_Sand",
+      "primitive": "cube",
+      "position": [-1.0, -0.5, 0.012],
+      "rotation": [0, 0, -6],
+      "scale": [48.0, 34.0, 0.025],
+      "color": [0.66, 0.35, 0.1],
+      "material_profile": "sand"
+    },
+    {
+      "id": "pit_apron",
+      "name": "Pit_Apron",
+      "primitive": "cube",
+      "position": [-17.0, -30.8, 0.035],
+      "rotation": [0, 0, -8],
+      "scale": [21.0, 4.0, 0.07],
+      "color": [0.08, 0.085, 0.09],
+      "material_profile": "asphalt"
+    },
+    {
+      "id": "pit_wall",
+      "name": "Connected_Pit_Wall",
+      "primitive": "cube",
+      "position": [-17.0, -28.4, 0.52],
+      "rotation": [0, 0, -8],
+      "scale": [21.5, 0.28, 1.04],
+      "color": [0.52, 0.54, 0.53],
+      "material_profile": "concrete"
+    },
+    {
+      "id": "timing_tower",
+      "name": "Timing_Tower",
+      "primitive": "cube",
+      "position": [-28.0, -31.0, 3.0],
+      "rotation": [0, 0, 0],
+      "scale": [3.2, 3.0, 6.0],
+      "color": [0.27, 0.3, 0.32],
+      "material_profile": "concrete"
+    },
+    {
+      "id": "grandstand_base",
+      "name": "Grandstand_Base",
+      "primitive": "cube",
+      "position": [35.0, 7.0, 2.2],
+      "rotation": [0, 0, -9],
+      "scale": [3.4, 22.0, 4.4],
+      "color": [0.43, 0.45, 0.46],
+      "material_profile": "concrete"
+    },
+    {
+      "id": "grandstand_roof",
+      "name": "Grandstand_Roof",
+      "primitive": "cube",
+      "position": [34.5, 7.0, 4.65],
+      "rotation": [0, 0, -9],
+      "scale": [5.0, 24.0, 0.22],
+      "color": [0.16, 0.18, 0.2],
+      "material_profile": "metal"
+    },
+    {
+      "id": "start_pylon_left",
+      "name": "Start_Pylon_Left",
+      "primitive": "cube",
+      "position": [-30.7, -15.6, 2.3],
+      "rotation": [0, 0, -44],
+      "scale": [0.48, 0.48, 4.6],
+      "color": [0.12, 0.14, 0.15],
+      "material_profile": "metal"
+    },
+    {
+      "id": "start_pylon_right",
+      "name": "Start_Pylon_Right",
+      "primitive": "cube",
+      "position": [-27.4, -18.8, 2.3],
+      "rotation": [0, 0, -44],
+      "scale": [0.48, 0.48, 4.6],
+      "color": [0.12, 0.14, 0.15],
+      "material_profile": "metal"
+    },
+    {
+      "id": "start_crossbeam",
+      "name": "Start_Crossbeam",
+      "primitive": "cube",
+      "position": [-29.05, -17.2, 4.55],
+      "rotation": [0, 0, -44],
+      "scale": [5.0, 0.5, 0.5],
+      "color": [0.85, 0.86, 0.83],
+      "material_profile": "metal"
+    }
+  ],
+  "physics": {
+    "enabled": false
+  },
+  "camera": {
+    "name": "Daylight_Circuit_Main_Camera",
+    "lens_mm": 32,
+    "start_position": [-39.0, -28.0, 4.5],
+    "target": "bike_01"
+  },
+  "shots": [
+    {
+      "id": "shot_01_grid_arc",
+      "start_time": 0,
+      "end_time": 3.0,
+      "style": "handheld_arc",
+      "arc_strength": 0.9,
+      "start_position": [-40.0, -27.0, 3.7],
+      "end_position": [-24.0, -29.0, 4.8],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 2.3],
+      "follow_offset": [-14.0, -16.0, 2.8],
+      "follow_end_offset": [-16.0, -15.0, 3.1],
+      "camera": {"name": "Shot_01_Grid_Arc_Camera", "lens_mm": 26},
+      "handheld": {"amount": 0.025, "aim_amount": 0.018, "interval_frames": 6}
+    },
+    {
+      "id": "shot_02_sunlit_chase",
+      "start_time": 3.0,
+      "end_time": 6.0,
+      "style": "handheld_arc",
+      "arc_strength": 0.65,
+      "start_position": [-4.0, -30.0, 3.2],
+      "end_position": [17.0, -24.0, 4.4],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 2.4],
+      "follow_offset": [-14.0, -18.0, 2.9],
+      "follow_end_offset": [-15.0, -18.0, 3.1],
+      "camera": {"name": "Shot_02_Sunlit_Chase_Camera", "lens_mm": 26},
+      "handheld": {"amount": 0.028, "aim_amount": 0.02, "interval_frames": 6}
+    },
+    {
+      "id": "shot_03_grandstand_corner",
+      "start_time": 6.0,
+      "end_time": 9.0,
+      "style": "handheld_arc",
+      "arc_strength": 1.1,
+      "start_position": [34.0, -7.0, 5.2],
+      "end_position": [30.0, 12.0, 4.5],
+      "target": "bike_02",
+      "end_target": "bike_02",
+      "target_offset": [0, 0, 2.3],
+      "follow_offset": [14.0, -16.0, 3.4],
+      "follow_end_offset": [16.0, -17.0, 3.7],
+      "camera": {"name": "Shot_03_Grandstand_Camera", "lens_mm": 27},
+      "handheld": {"amount": 0.022, "aim_amount": 0.018, "interval_frames": 6}
+    },
+    {
+      "id": "shot_04_coastal_sweep",
+      "start_time": 9.0,
+      "end_time": 11.5,
+      "style": "handheld_arc",
+      "arc_strength": 0.8,
+      "start_position": [21.0, 25.0, 5.8],
+      "end_position": [-4.0, 30.0, 6.4],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 2.4],
+      "follow_offset": [-14.0, -19.0, 3.0],
+      "follow_end_offset": [-15.0, -19.0, 3.2],
+      "camera": {"name": "Shot_04_Coastal_Sweep_Camera", "lens_mm": 26},
+      "handheld": {"amount": 0.03, "aim_amount": 0.02, "interval_frames": 6}
+    },
+    {
+      "id": "shot_05_finish_pass",
+      "start_time": 11.5,
+      "end_time": 14.0,
+      "style": "handheld_arc",
+      "arc_strength": 0.55,
+      "start_position": [-34.0, 4.0, 3.5],
+      "end_position": [-36.0, -15.0, 4.4],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 2.3],
+      "follow_offset": [-14.0, -16.0, 2.9],
+      "follow_end_offset": [-15.0, -17.0, 3.1],
+      "camera": {"name": "Shot_05_Finish_Pass_Camera", "lens_mm": 27},
+      "handheld": {"amount": 0.026, "aim_amount": 0.02, "interval_frames": 6}
+    }
+  ],
+  "events": []
+}

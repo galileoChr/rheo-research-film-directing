@@ -1,0 +1,7 @@
+{
+  "project_name": "AI Film Engine Prototype",
+  "blender_executable": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "default_scene": "scenes/scene_001.json",
+  "default_blend_output": "output/scene_001.blend",
+  "default_preview_output": "output/scene_001_preview.mp4"
+}

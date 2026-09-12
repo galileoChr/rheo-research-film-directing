@@ -1,0 +1,343 @@
+{
+  "scene": {
+    "id": "scene_007",
+    "name": "Goldwing Switchback Track",
+    "fps": 24,
+    "duration_seconds": 14,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 110,
+    "floor_color": [0.18, 0.21, 0.2],
+    "grid": false
+  },
+  "lighting": {
+    "world_color": [0.42, 0.43, 0.45],
+    "key_position": [-18.0, -24.0, 18.0],
+    "key_energy": 4300,
+    "key_size": 14.0,
+    "fill_position": [24.0, -12.0, 8.0],
+    "fill_energy": 1150,
+    "fill_color": [0.62, 0.74, 1.0],
+    "rim_position": [8.0, 30.0, 10.0],
+    "rim_energy": 1500,
+    "rim_color": [1.0, 0.73, 0.5],
+    "extra_area_lights": [
+      {
+        "name": "Harbor_Glow",
+        "position": [0.0, 42.0, 13.0],
+        "energy": 1700,
+        "size": 26.0,
+        "color": [1.0, 0.78, 0.58]
+      }
+    ]
+  },
+  "characters": [],
+  "track": {
+    "type": "procedural_elevated_skyway",
+    "visible": true,
+    "closed": true,
+    "width": 4.8,
+    "curve_resolution": 14,
+    "barriers": true,
+    "supports": true,
+    "support_stride": 7,
+    "support_min_height": 0.75,
+    "support_radius": 0.2,
+    "road_color": [0.06, 0.065, 0.064],
+    "support_color": [0.5, 0.51, 0.5],
+    "points": [
+      [-31.0, -17.0, 0.12],
+      [-19.0, -26.0, 0.35],
+      [-2.0, -28.0, 1.0],
+      [16.0, -24.0, 2.0],
+      [31.0, -13.0, 3.1],
+      [36.0, 4.0, 4.35],
+      [27.0, 18.0, 4.05],
+      [9.0, 25.0, 3.0],
+      [-9.0, 22.0, 2.1],
+      [-21.0, 12.0, 2.75],
+      [-31.0, 1.0, 4.6],
+      [-24.0, -10.0, 5.05],
+      [-8.0, -8.0, 4.05],
+      [9.0, -3.0, 2.75],
+      [18.0, 8.0, 1.35],
+      [5.0, 13.0, 0.45],
+      [-13.0, 8.0, 0.14],
+      [-28.0, -3.0, 0.12]
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "bike_01",
+      "name": "Lead_Red_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "NEGATIVE_Y",
+      "import_up_axis": "Z",
+      "procedural_materials": true,
+      "paint_color": [0.36, 0.025, 0.018],
+      "rider_color": [0.08, 0.08, 0.075],
+      "target_length": 2.6,
+      "lane_offset": -0.62,
+      "start_progress": 0.0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 1.0,
+      "lean_degrees": 20,
+      "key_interval_frames": 5
+    },
+    {
+      "id": "bike_02",
+      "name": "Middle_Graphite_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "NEGATIVE_Y",
+      "import_up_axis": "Z",
+      "procedural_materials": true,
+      "paint_color": [0.035, 0.04, 0.045],
+      "rider_color": [0.16, 0.16, 0.15],
+      "target_length": 2.5,
+      "lane_offset": 0.38,
+      "start_progress": -8.5,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.985,
+      "lean_degrees": 18,
+      "key_interval_frames": 5
+    },
+    {
+      "id": "bike_03",
+      "name": "Rear_Pearl_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "NEGATIVE_Y",
+      "import_up_axis": "Z",
+      "procedural_materials": true,
+      "paint_color": [0.72, 0.7, 0.63],
+      "rider_color": [0.1, 0.11, 0.12],
+      "target_length": 2.45,
+      "lane_offset": -0.05,
+      "start_progress": -17.5,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.965,
+      "lean_degrees": 17,
+      "key_interval_frames": 5
+    }
+  ],
+  "props": [
+    {
+      "id": "sunset_backdrop",
+      "name": "Sunset_Backdrop",
+      "primitive": "cube",
+      "position": [0.0, 52.0, 12.0],
+      "rotation": [0, 0, 0],
+      "scale": [120.0, 0.18, 24.0],
+      "color": [0.66, 0.56, 0.58]
+    },
+    {
+      "id": "harbor_water",
+      "name": "Harbor_Water",
+      "primitive": "cube",
+      "position": [8.0, 26.0, 0.035],
+      "rotation": [0, 0, -5],
+      "scale": [96.0, 24.0, 0.07],
+      "color": [0.07, 0.16, 0.18]
+    },
+    {
+      "id": "lower_service_loop",
+      "name": "Lower_Service_Loop",
+      "primitive": "cube",
+      "position": [-5.0, -32.0, 0.055],
+      "rotation": [0, 0, 6],
+      "scale": [72.0, 2.6, 0.11],
+      "color": [0.07, 0.075, 0.075]
+    },
+    {
+      "id": "grandstand_wall",
+      "name": "Grandstand_Wall",
+      "primitive": "cube",
+      "position": [-42.0, 3.0, 3.8],
+      "rotation": [0, 0, 8],
+      "scale": [2.2, 30.0, 7.6],
+      "color": [0.42, 0.42, 0.43]
+    },
+    {
+      "id": "city_block_a",
+      "name": "City_Block_A",
+      "primitive": "cube",
+      "position": [-28.0, 42.0, 5.0],
+      "rotation": [0, 0, 0],
+      "scale": [10.0, 1.1, 10.0],
+      "color": [0.43, 0.42, 0.43]
+    },
+    {
+      "id": "city_block_b",
+      "name": "City_Block_B",
+      "primitive": "cube",
+      "position": [-9.0, 43.0, 7.0],
+      "rotation": [0, 0, 0],
+      "scale": [12.0, 1.1, 14.0],
+      "color": [0.37, 0.38, 0.4]
+    },
+    {
+      "id": "city_block_c",
+      "name": "City_Block_C",
+      "primitive": "cube",
+      "position": [17.0, 42.5, 5.8],
+      "rotation": [0, 0, 0],
+      "scale": [13.0, 1.0, 11.6],
+      "color": [0.48, 0.44, 0.42]
+    },
+    {
+      "id": "start_arch_left",
+      "name": "Start_Arch_Left",
+      "primitive": "cube",
+      "position": [-30.5, -16.4, 2.8],
+      "rotation": [0, 0, -37],
+      "scale": [0.38, 0.38, 5.6],
+      "color": [0.08, 0.09, 0.095]
+    },
+    {
+      "id": "start_arch_right",
+      "name": "Start_Arch_Right",
+      "primitive": "cube",
+      "position": [-27.0, -19.1, 2.8],
+      "rotation": [0, 0, -37],
+      "scale": [0.38, 0.38, 5.6],
+      "color": [0.08, 0.09, 0.095]
+    },
+    {
+      "id": "start_arch_top",
+      "name": "Start_Arch_Top",
+      "primitive": "cube",
+      "position": [-28.75, -17.75, 5.75],
+      "rotation": [0, 0, -37],
+      "scale": [5.1, 0.34, 0.34],
+      "color": [0.9, 0.9, 0.86]
+    }
+  ],
+  "physics": {
+    "enabled": false
+  },
+  "camera": {
+    "name": "Goldwing_Main_Camera",
+    "lens_mm": 32,
+    "start_position": [-36.0, -30.0, 5.2],
+    "target": "bike_01"
+  },
+  "shots": [
+    {
+      "id": "shot_01_start_sweep",
+      "start_time": 0,
+      "end_time": 2.8,
+      "style": "handheld_arc",
+      "arc_strength": 0.75,
+      "start_position": [-38.0, -32.0, 4.0],
+      "end_position": [-21.0, -31.0, 5.3],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.72],
+      "camera": {
+        "name": "Shot_01_Start_Sweep_Camera",
+        "lens_mm": 32
+      },
+      "handheld": {
+        "amount": 0.03,
+        "aim_amount": 0.02,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_02_outer_climb",
+      "start_time": 2.8,
+      "end_time": 5.4,
+      "style": "handheld_arc",
+      "arc_strength": -0.52,
+      "start_position": [34.0, -20.0, 4.4],
+      "end_position": [42.0, 2.0, 6.4],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.7],
+      "camera": {
+        "name": "Shot_02_Outer_Climb_Camera",
+        "lens_mm": 44
+      },
+      "handheld": {
+        "amount": 0.026,
+        "aim_amount": 0.018,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_03_map_the_switchback",
+      "start_time": 5.4,
+      "end_time": 8.4,
+      "style": "handheld_arc",
+      "arc_strength": 1.25,
+      "start_position": [28.0, -6.0, 19.0],
+      "end_position": [-24.0, 2.0, 18.0],
+      "target": "bike_01",
+      "end_target": "bike_02",
+      "target_offset": [0, 0, 0.62],
+      "camera": {
+        "name": "Shot_03_Switchback_Overhead_Camera",
+        "lens_mm": 24
+      },
+      "handheld": {
+        "amount": 0.016,
+        "aim_amount": 0.012,
+        "interval_frames": 8
+      }
+    },
+    {
+      "id": "shot_04_bridge_chase",
+      "start_time": 8.4,
+      "end_time": 11.2,
+      "style": "handheld_arc",
+      "arc_strength": -0.68,
+      "start_position": [-40.0, -3.0, 6.0],
+      "end_position": [-29.0, -15.0, 7.0],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.72],
+      "camera": {
+        "name": "Shot_04_Bridge_Chase_Camera",
+        "lens_mm": 54
+      },
+      "handheld": {
+        "amount": 0.028,
+        "aim_amount": 0.02,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_05_low_finish",
+      "start_time": 11.2,
+      "end_time": 14,
+      "style": "handheld_arc",
+      "arc_strength": 0.45,
+      "start_position": [-4.0, 16.0, 2.5],
+      "end_position": [-23.0, 13.0, 2.3],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.7],
+      "camera": {
+        "name": "Shot_05_Low_Finish_Camera",
+        "lens_mm": 58
+      },
+      "handheld": {
+        "amount": 0.03,
+        "aim_amount": 0.021,
+        "interval_frames": 5
+      }
+    }
+  ],
+  "events": []
+}

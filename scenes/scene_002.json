@@ -1,0 +1,262 @@
+{
+  "scene": {
+    "id": "scene_002",
+    "name": "Crossing The Room",
+    "fps": 24,
+    "duration_seconds": 14,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "wide_room",
+    "floor_size": 18,
+    "width": 15,
+    "depth": 13,
+    "height": 4.4,
+    "floor_color": [0.42, 0.43, 0.4]
+  },
+  "characters": [
+    {
+      "id": "character_a",
+      "name": "Character A",
+      "primitive": "capsule",
+      "position": [-5, -1.5, 0],
+      "rotation": [0, 0, 18],
+      "collision_radius": 0.78,
+      "color": [0.1, 0.45, 1.0]
+    },
+    {
+      "id": "character_b",
+      "name": "Character B",
+      "primitive": "capsule",
+      "position": [3.2, 2.4, 0],
+      "rotation": [0, 0, 210],
+      "collision_radius": 0.78,
+      "color": [1.0, 0.62, 0.12]
+    },
+    {
+      "id": "character_c",
+      "name": "Character C",
+      "primitive": "capsule",
+      "position": [-1.4, 3.6, 0],
+      "rotation": [0, 0, 165],
+      "collision_radius": 0.78,
+      "color": [0.34, 0.84, 0.42]
+    },
+    {
+      "id": "character_d",
+      "name": "Character D",
+      "primitive": "capsule",
+      "position": [5.2, -2.1, 0],
+      "rotation": [0, 0, 300],
+      "collision_radius": 0.78,
+      "color": [0.86, 0.28, 0.82]
+    }
+  ],
+  "props": [
+    {
+      "id": "center_table",
+      "name": "Center_Table",
+      "primitive": "cube",
+      "position": [0.35, 0.55, 0.32],
+      "rotation": [0, 0, -12],
+      "scale": [2.3, 1.1, 0.32],
+      "color": [0.46, 0.34, 0.25]
+    },
+    {
+      "id": "rear_platform",
+      "name": "Rear_Platform",
+      "primitive": "cube",
+      "position": [2.5, 4.15, 0.18],
+      "rotation": [0, 0, 0],
+      "scale": [5.2, 1.6, 0.36],
+      "color": [0.28, 0.29, 0.31]
+    },
+    {
+      "id": "left_column",
+      "name": "Left_Depth_Column",
+      "primitive": "cylinder",
+      "position": [-5.9, 2.3, 1.55],
+      "rotation": [0, 0, 0],
+      "scale": [0.55, 0.55, 3.1],
+      "color": [0.58, 0.6, 0.59]
+    },
+    {
+      "id": "right_column",
+      "name": "Right_Depth_Column",
+      "primitive": "cylinder",
+      "position": [5.9, 1.7, 1.55],
+      "rotation": [0, 0, 0],
+      "scale": [0.55, 0.55, 3.1],
+      "color": [0.58, 0.6, 0.59]
+    },
+    {
+      "id": "blocking_marker_a",
+      "name": "Blue_Blocking_Marker",
+      "primitive": "cylinder",
+      "position": [-1.45, -0.75, 0.035],
+      "rotation": [0, 0, 0],
+      "scale": [0.95, 0.95, 0.07],
+      "color": [0.05, 0.28, 0.9]
+    },
+    {
+      "id": "blocking_marker_b",
+      "name": "Amber_Blocking_Marker",
+      "primitive": "cylinder",
+      "position": [3.35, 0.9, 0.035],
+      "rotation": [0, 0, 0],
+      "scale": [0.95, 0.95, 0.07],
+      "color": [1.0, 0.48, 0.08]
+    }
+  ],
+  "physics": {
+    "enabled": true,
+    "origin": [-4.8, 4.6, 0],
+    "demo": "rolling_ball_hits_blocks"
+  },
+  "camera": {
+    "name": "Camera_Main",
+    "lens_mm": 35,
+    "start_position": [-1.8, -9.5, 3.1],
+    "target": [0, 0.8, 1.35]
+  },
+  "shots": [
+    {
+      "id": "shot_01_wide_arrival",
+      "start_time": 0,
+      "end_time": 4.5,
+      "style": "handheld_arc",
+      "arc_strength": 0.55,
+      "start_position": [-2.8, -10.2, 3.15],
+      "end_position": [-1.15, -8.35, 2.75],
+      "target": [-0.3, 0.45, 1.35],
+      "end_target": [0.15, 0.8, 1.35],
+      "camera": {
+        "name": "Shot_01_Wide_Arrival_Camera",
+        "lens_mm": 28
+      },
+      "handheld": {
+        "amount": 0.035,
+        "aim_amount": 0.025,
+        "interval_frames": 7
+      }
+    },
+    {
+      "id": "shot_02_over_table",
+      "start_time": 4.5,
+      "end_time": 9.5,
+      "style": "handheld_arc",
+      "arc_strength": -0.72,
+      "start_position": [4.9, -4.9, 2.25],
+      "end_position": [2.25, -3.55, 2.05],
+      "target": [1.15, 1.0, 1.25],
+      "end_target": [0.05, 1.35, 1.32],
+      "camera": {
+        "name": "Shot_02_Over_Table_Camera",
+        "lens_mm": 38
+      },
+      "handheld": {
+        "amount": 0.045,
+        "aim_amount": 0.035,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_03_push_in",
+      "start_time": 9.5,
+      "end_time": 14,
+      "style": "handheld_arc",
+      "arc_strength": 0.25,
+      "start_position": [-3.2, -5.2, 2.2],
+      "end_position": [-1.25, -3.15, 1.85],
+      "target": [-0.25, 0.15, 1.4],
+      "end_target": [0.25, 1.15, 1.38],
+      "camera": {
+        "name": "Shot_03_Push_In_Camera",
+        "lens_mm": 50
+      },
+      "handheld": {
+        "amount": 0.028,
+        "aim_amount": 0.022,
+        "interval_frames": 8
+      }
+    }
+  ],
+  "events": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "character": "character_a",
+      "action": "move",
+      "from": [-5, -1.5, 0],
+      "waypoints": [
+        {
+          "time": 1.8,
+          "position": [-3.4, -2.3, 0]
+        },
+        {
+          "time": 3.1,
+          "position": [-2.15, -1.3, 0]
+        }
+      ],
+      "to": [-1.45, -0.75, 0]
+    },
+    {
+      "start_time": 2,
+      "end_time": 7.5,
+      "character": "character_d",
+      "action": "move",
+      "from": [5.2, -2.1, 0],
+      "waypoints": [
+        {
+          "time": 3.6,
+          "position": [4.6, -0.65, 0]
+        },
+        {
+          "time": 5.8,
+          "position": [1.25, -0.45, 0]
+        }
+      ],
+      "to": [-0.65, -0.62, 0]
+    },
+    {
+      "start_time": 5,
+      "end_time": 10,
+      "character": "character_c",
+      "action": "move",
+      "from": [-1.4, 3.6, 0],
+      "waypoints": [
+        {
+          "time": 7.0,
+          "position": [-2.25, 3.1, 0]
+        },
+        {
+          "time": 8.7,
+          "position": [-1.35, 2.65, 0]
+        }
+      ],
+      "to": [-0.75, 2.85, 0]
+    },
+    {
+      "start_time": 8,
+      "end_time": 13,
+      "character": "character_b",
+      "action": "move",
+      "from": [3.2, 2.4, 0],
+      "waypoints": [
+        {
+          "time": 10.2,
+          "position": [2.95, 3.15, 0]
+        },
+        {
+          "time": 11.8,
+          "position": [2.05, 2.25, 0]
+        }
+      ],
+      "to": [1.55, 1.45, 0]
+    }
+  ]
+}

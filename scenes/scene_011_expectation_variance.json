@@ -1,0 +1,80 @@
+{
+  "scene": {
+    "id": "scene_011",
+    "name": "Same Edge, Different Ride",
+    "fps": 24,
+    "duration_seconds": 12,
+    "resolution": {"width": 1280, "height": 720, "percentage": 100}
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 100,
+    "floor_color": [0.003, 0.006, 0.012],
+    "floor_material": "asphalt",
+    "grid": false
+  },
+  "quant_visualization": {"type": "expectation_variance"},
+  "lighting": {
+    "world_color": [0.003, 0.006, 0.018],
+    "background_strength": 0.06,
+    "sun": {"name": "EV_Soft_Key", "rotation": [0.35, -0.45, -1.4], "energy": 0.28, "angle": 0.25, "color": [0.18, 0.28, 0.7]},
+    "key_position": [-5.0, -12.0, 14.0],
+    "key_target": [0.0, 3.8, 5.0],
+    "key_energy": 300,
+    "key_size": 14.0,
+    "key_color": [0.18, 0.38, 0.92],
+    "fill_position": [7.0, -2.0, 8.0],
+    "fill_energy": 28,
+    "fill_color": [0.08, 0.35, 0.34],
+    "rim_position": [4.0, 8.0, 12.0],
+    "rim_energy": 40,
+    "rim_color": [0.3, 0.6, 1.0]
+  },
+  "architecture": null,
+  "characters": [],
+  "vehicles": [],
+  "props": [],
+  "physics": {"enabled": false},
+  "camera": {
+    "name": "Expectation_Variance_Camera",
+    "lens_mm": 47,
+    "start_position": [-7.0, -20.0, 7.4],
+    "target": [-3.2, 3.7, 5.6]
+  },
+  "shots": [
+    {
+      "id": "shot_01_expectation",
+      "start_time": 0,
+      "end_time": 3.5,
+      "style": "arc",
+      "arc_strength": 0.18,
+      "start_position": [-7.0, -20.0, 7.4],
+      "end_position": [-4.2, -19.0, 7.0],
+      "target": [-3.6, 3.7, 5.8],
+      "camera": {"name": "Shot_01_Expectation", "lens_mm": 47}
+    },
+    {
+      "id": "shot_02_compare_distributions",
+      "start_time": 3.5,
+      "end_time": 7.2,
+      "style": "arc",
+      "arc_strength": 0.24,
+      "start_position": [-3.8, -19.0, 6.95],
+      "end_position": [2.6, -19.5, 7.05],
+      "target": [0.0, 3.7, 5.65],
+      "camera": {"name": "Shot_02_Compare", "lens_mm": 47}
+    },
+    {
+      "id": "shot_03_path_risk",
+      "start_time": 7.2,
+      "end_time": 12.0,
+      "style": "arc",
+      "arc_strength": 0.2,
+      "start_position": [1.8, -19.5, 6.9],
+      "end_position": [5.0, -20.5, 6.7],
+      "target": [2.0, 3.7, 3.65],
+      "camera": {"name": "Shot_03_Path_Risk", "lens_mm": 49}
+    }
+  ],
+  "events": []
+}

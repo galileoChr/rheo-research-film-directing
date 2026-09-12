@@ -1,0 +1,86 @@
+{
+  "scene": {
+    "id": "scene_010",
+    "name": "What If: Probability Field",
+    "fps": 24,
+    "duration_seconds": 10,
+    "resolution": {"width": 1280, "height": 720, "percentage": 100}
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 100,
+    "floor_color": [0.004, 0.007, 0.014],
+    "floor_material": "asphalt",
+    "grid": false
+  },
+  "quant_visualization": {"type": "probability_field"},
+  "lighting": {
+    "world_color": [0.004, 0.007, 0.018],
+    "background_strength": 0.08,
+    "sun": {
+      "name": "Quant_Soft_Key",
+      "rotation": [0.35, -0.45, -1.4],
+      "energy": 0.35,
+      "angle": 0.25,
+      "color": [0.18, 0.28, 0.7]
+    },
+    "key_position": [-6.0, -13.0, 14.0],
+    "key_target": [0.0, 3.8, 5.0],
+    "key_energy": 330,
+    "key_size": 14.0,
+    "key_color": [0.22, 0.45, 1.0],
+    "fill_position": [7.0, -2.0, 8.0],
+    "fill_energy": 35,
+    "fill_color": [0.08, 0.45, 0.34],
+    "rim_position": [4.0, 8.0, 12.0],
+    "rim_energy": 45,
+    "rim_color": [0.3, 0.6, 1.0]
+  },
+  "architecture": null,
+  "characters": [],
+  "vehicles": [],
+  "props": [],
+  "physics": {"enabled": false},
+  "camera": {
+    "name": "Probability_Field_Camera",
+    "lens_mm": 46,
+    "start_position": [-9.5, -20.0, 7.3],
+    "target": [-2.5, 3.7, 5.2]
+  },
+  "shots": [
+    {
+      "id": "shot_01_observed_price",
+      "start_time": 0,
+      "end_time": 3.2,
+      "style": "arc",
+      "arc_strength": 0.25,
+      "start_position": [-10.0, -20.0, 7.3],
+      "end_position": [-7.0, -18.0, 6.9],
+      "target": [-3.4, 3.7, 5.15],
+      "camera": {"name": "Shot_01_Observed_Price", "lens_mm": 48}
+    },
+    {
+      "id": "shot_02_distribution_reveal",
+      "start_time": 3.2,
+      "end_time": 6.8,
+      "style": "arc",
+      "arc_strength": 0.34,
+      "start_position": [-6.3, -18.0, 6.7],
+      "end_position": [-1.0, -17.0, 6.3],
+      "target": [3.1, 3.7, 5.2],
+      "camera": {"name": "Shot_02_Distribution_Reveal", "lens_mm": 47}
+    },
+    {
+      "id": "shot_03_probability_map",
+      "start_time": 6.8,
+      "end_time": 10.0,
+      "style": "arc",
+      "arc_strength": 0.2,
+      "start_position": [-0.5, -17.0, 6.25],
+      "end_position": [4.2, -18.5, 6.7],
+      "target": [4.2, 3.7, 5.15],
+      "camera": {"name": "Shot_03_Probability_Map", "lens_mm": 48}
+    }
+  ],
+  "events": []
+}

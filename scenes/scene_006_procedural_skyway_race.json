@@ -1,0 +1,360 @@
+{
+  "scene": {
+    "id": "scene_006",
+    "name": "Procedural Skyway Race",
+    "fps": 24,
+    "duration_seconds": 14,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 86,
+    "floor_color": [0.16, 0.2, 0.19],
+    "grid": false
+  },
+  "lighting": {
+    "world_color": [0.36, 0.38, 0.42],
+    "key_position": [-14.0, -18.0, 15.0],
+    "key_energy": 3600,
+    "key_size": 12.0,
+    "fill_position": [18.0, -10.0, 7.0],
+    "fill_energy": 900,
+    "fill_color": [0.62, 0.74, 1.0],
+    "rim_position": [8.0, 22.0, 8.0],
+    "rim_energy": 1200,
+    "rim_color": [1.0, 0.74, 0.46],
+    "extra_area_lights": [
+      {
+        "name": "Skyway_Horizon_Glow",
+        "position": [0.0, 32.0, 10.0],
+        "energy": 1300,
+        "size": 22.0,
+        "color": [1.0, 0.77, 0.58]
+      }
+    ]
+  },
+  "characters": [],
+  "track": {
+    "type": "procedural_elevated_skyway",
+    "visible": true,
+    "closed": true,
+    "width": 3.6,
+    "curve_resolution": 12,
+    "barriers": true,
+    "supports": true,
+    "support_stride": 8,
+    "support_min_height": 0.85,
+    "support_radius": 0.18,
+    "road_color": [0.055, 0.06, 0.064],
+    "support_color": [0.48, 0.5, 0.5],
+    "points": [
+      [-22.0, -14.0, 0.08],
+      [-8.0, -18.0, 0.35],
+      [8.0, -15.0, 1.15],
+      [20.0, -7.0, 2.35],
+      [24.0, 5.0, 3.35],
+      [15.0, 14.0, 3.05],
+      [2.0, 16.0, 2.2],
+      [-10.0, 12.0, 1.65],
+      [-18.0, 6.0, 2.45],
+      [-25.0, -2.0, 3.75],
+      [-18.0, -8.0, 4.0],
+      [-5.0, -6.0, 3.15],
+      [9.0, -1.0, 1.45],
+      [16.0, 7.0, 0.62],
+      [4.0, 10.0, 0.12],
+      [-13.0, 5.0, 0.05],
+      [-24.0, -4.0, 0.08]
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "bike_01",
+      "name": "Skyway_Red_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "Y",
+      "import_up_axis": "Z",
+      "color": [0.92, 0.025, 0.025],
+      "accent_color": [1.0, 0.82, 0.1],
+      "wheel_radius": 0.46,
+      "target_length": 2.6,
+      "lane_offset": -0.42,
+      "start_progress": 0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 1.0,
+      "lean_degrees": 24,
+      "key_interval_frames": 5
+    },
+    {
+      "id": "bike_02",
+      "name": "Skyway_Blue_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "Y",
+      "import_up_axis": "Z",
+      "color": [0.04, 0.22, 0.92],
+      "accent_color": [0.9, 0.95, 1.0],
+      "wheel_radius": 0.44,
+      "target_length": 2.5,
+      "lane_offset": 0.28,
+      "start_progress": -6.0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.98,
+      "lean_degrees": 22,
+      "key_interval_frames": 5
+    },
+    {
+      "id": "bike_03",
+      "name": "Skyway_Gold_Goldwing",
+      "type": "motorcycle",
+      "asset_path": "Hondagoldwing.obj",
+      "import_forward_axis": "Y",
+      "import_up_axis": "Z",
+      "color": [0.95, 0.58, 0.08],
+      "accent_color": [0.1, 0.1, 0.1],
+      "wheel_radius": 0.44,
+      "target_length": 2.45,
+      "lane_offset": 0.0,
+      "start_progress": -11.0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 0.96,
+      "lean_degrees": 21,
+      "key_interval_frames": 5
+    }
+  ],
+  "props": [
+    {
+      "id": "warm_sky_backdrop",
+      "name": "Warm_Sky_Backdrop",
+      "primitive": "cube",
+      "position": [0.0, 39.0, 10.0],
+      "rotation": [0, 0, 0],
+      "scale": [94.0, 0.16, 20.0],
+      "color": [0.66, 0.57, 0.58]
+    },
+    {
+      "id": "horizon_water",
+      "name": "Horizon_Water",
+      "primitive": "cube",
+      "position": [0.0, 14.5, 0.035],
+      "rotation": [0, 0, 0],
+      "scale": [80.0, 15.0, 0.06],
+      "color": [0.08, 0.16, 0.19]
+    },
+    {
+      "id": "infield_plateau",
+      "name": "Infield_Plateau",
+      "primitive": "cube",
+      "position": [-5.0, -1.5, 0.04],
+      "rotation": [0, 0, -8],
+      "scale": [34.0, 22.0, 0.08],
+      "color": [0.34, 0.25, 0.16]
+    },
+    {
+      "id": "service_road",
+      "name": "Service_Road",
+      "primitive": "cube",
+      "position": [11.0, -22.0, 0.045],
+      "rotation": [0, 0, 9],
+      "scale": [34.0, 2.2, 0.09],
+      "color": [0.075, 0.08, 0.08]
+    },
+    {
+      "id": "city_block_left",
+      "name": "City_Block_Left",
+      "primitive": "cube",
+      "position": [-30.0, 32.0, 4.0],
+      "rotation": [0, 0, 0],
+      "scale": [7.0, 1.0, 8.0],
+      "color": [0.44, 0.43, 0.45]
+    },
+    {
+      "id": "city_block_mid",
+      "name": "City_Block_Mid",
+      "primitive": "cube",
+      "position": [-7.0, 33.0, 5.5],
+      "rotation": [0, 0, 0],
+      "scale": [10.0, 1.1, 11.0],
+      "color": [0.38, 0.39, 0.41]
+    },
+    {
+      "id": "city_block_right",
+      "name": "City_Block_Right",
+      "primitive": "cube",
+      "position": [21.0, 32.5, 4.6],
+      "rotation": [0, 0, 0],
+      "scale": [9.0, 1.0, 9.2],
+      "color": [0.48, 0.44, 0.42]
+    },
+    {
+      "id": "launch_arch_left",
+      "name": "Launch_Arch_Left",
+      "primitive": "cube",
+      "position": [-21.7, -13.0, 2.2],
+      "rotation": [0, 0, -16],
+      "scale": [0.35, 0.35, 4.4],
+      "color": [0.08, 0.09, 0.1]
+    },
+    {
+      "id": "launch_arch_right",
+      "name": "Launch_Arch_Right",
+      "primitive": "cube",
+      "position": [-18.3, -14.1, 2.2],
+      "rotation": [0, 0, -16],
+      "scale": [0.35, 0.35, 4.4],
+      "color": [0.08, 0.09, 0.1]
+    },
+    {
+      "id": "launch_arch_top",
+      "name": "Launch_Arch_Top",
+      "primitive": "cube",
+      "position": [-20.0, -13.55, 4.5],
+      "rotation": [0, 0, -16],
+      "scale": [3.8, 0.32, 0.3],
+      "color": [0.9, 0.9, 0.86]
+    },
+    {
+      "id": "camera_crane_marker",
+      "name": "Camera_Crane_Marker",
+      "primitive": "cube",
+      "position": [5.5, -23.0, 3.3],
+      "rotation": [0, 0, 22],
+      "scale": [0.25, 0.25, 6.6],
+      "color": [0.06, 0.06, 0.065]
+    },
+    {
+      "id": "camera_crane_arm",
+      "name": "Camera_Crane_Arm",
+      "primitive": "cube",
+      "position": [7.0, -22.0, 6.2],
+      "rotation": [0, 18, 22],
+      "scale": [5.0, 0.18, 0.18],
+      "color": [0.58, 0.6, 0.62]
+    }
+  ],
+  "physics": {
+    "enabled": false
+  },
+  "camera": {
+    "name": "Skyway_Main_Camera",
+    "lens_mm": 32,
+    "start_position": [-24.0, -22.0, 4.4],
+    "target": "bike_01"
+  },
+  "shots": [
+    {
+      "id": "shot_01_launch_to_ramp",
+      "start_time": 0,
+      "end_time": 2.7,
+      "style": "handheld_arc",
+      "arc_strength": 0.8,
+      "start_position": [-25.0, -23.0, 3.2],
+      "end_position": [-13.0, -21.0, 4.2],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.62],
+      "camera": {
+        "name": "Shot_01_Skyway_Launch_Camera",
+        "lens_mm": 30
+      },
+      "handheld": {
+        "amount": 0.035,
+        "aim_amount": 0.025,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_02_elevated_wall_pass",
+      "start_time": 2.7,
+      "end_time": 5.3,
+      "style": "handheld_arc",
+      "arc_strength": -0.55,
+      "start_position": [22.0, -12.0, 3.1],
+      "end_position": [27.0, -2.0, 5.0],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.58],
+      "camera": {
+        "name": "Shot_02_Elevated_Pass_Camera",
+        "lens_mm": 46
+      },
+      "handheld": {
+        "amount": 0.028,
+        "aim_amount": 0.02,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_03_full_skyway_map",
+      "start_time": 5.3,
+      "end_time": 8.4,
+      "style": "handheld_arc",
+      "arc_strength": 1.3,
+      "start_position": [18.0, -4.0, 17.0],
+      "end_position": [-14.0, 2.0, 15.5],
+      "target": "bike_01",
+      "end_target": "bike_02",
+      "target_offset": [0, 0, 0.52],
+      "camera": {
+        "name": "Shot_03_Skyway_Overhead_Camera",
+        "lens_mm": 24
+      },
+      "handheld": {
+        "amount": 0.018,
+        "aim_amount": 0.012,
+        "interval_frames": 8
+      }
+    },
+    {
+      "id": "shot_04_high_bridge_chase",
+      "start_time": 8.4,
+      "end_time": 11.2,
+      "style": "handheld_arc",
+      "arc_strength": -0.7,
+      "start_position": [-28.0, -1.0, 5.2],
+      "end_position": [-21.0, -8.5, 5.7],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.58],
+      "camera": {
+        "name": "Shot_04_High_Bridge_Chase_Camera",
+        "lens_mm": 54
+      },
+      "handheld": {
+        "amount": 0.03,
+        "aim_amount": 0.022,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_05_finish_drop",
+      "start_time": 11.2,
+      "end_time": 14,
+      "style": "handheld_arc",
+      "arc_strength": 0.48,
+      "start_position": [-4.0, 13.0, 2.4],
+      "end_position": [-18.0, 9.0, 2.0],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.6],
+      "camera": {
+        "name": "Shot_05_Finish_Drop_Camera",
+        "lens_mm": 60
+      },
+      "handheld": {
+        "amount": 0.032,
+        "aim_amount": 0.022,
+        "interval_frames": 5
+      }
+    }
+  ],
+  "events": []
+}

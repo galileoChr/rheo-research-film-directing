@@ -1,0 +1,68 @@
+{
+  "scene": {
+    "id": "scene_001",
+    "name": "First Encounter",
+    "fps": 24,
+    "duration_seconds": 8,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "simple_room"
+  },
+  "characters": [
+    {
+      "id": "character_a",
+      "name": "Character A",
+      "primitive": "capsule",
+      "position": [-2, 0, 0],
+      "rotation": [0, 0, 0],
+      "color": [0.1, 0.45, 1.0]
+    },
+    {
+      "id": "character_b",
+      "name": "Character B",
+      "primitive": "capsule",
+      "position": [2, 2, 0],
+      "rotation": [0, 0, 180],
+      "color": [1.0, 0.62, 0.12]
+    }
+  ],
+  "camera": {
+    "name": "Camera_Main",
+    "lens_mm": 35,
+    "start_position": [0, -8, 3],
+    "target": [0, 0.5, 1.35]
+  },
+  "events": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "character": "character_a",
+      "action": "move",
+      "from": [-2, 0, 0],
+      "to": [0, 0, 0]
+    },
+    {
+      "start_time": 3,
+      "end_time": 6,
+      "camera": "Camera_Main",
+      "action": "move",
+      "from": [0, -8, 3],
+      "to": [3, -6, 2.5],
+      "target": [0.9, 0.9, 1.35]
+    },
+    {
+      "start_time": 6,
+      "end_time": 8,
+      "camera": "Camera_Main",
+      "action": "move",
+      "from": [3, -6, 2.5],
+      "to": [1.2, -4.4, 2.1],
+      "target": [0.3, 0.45, 1.35]
+    }
+  ]
+}

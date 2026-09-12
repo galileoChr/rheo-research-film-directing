@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#201631" />
+    <title>What If? An Illustrated Probability Field</title>
+    <style>
+      :root {
+        --ink: #201631;
+        --night: #36243f;
+        --cream: #f7ead8;
+        --mustard: #f4b943;
+        --teal: #2b9597;
+        --deep-teal: #146a77;
+        --coral: #c77e91;
+        --leaf: #51b4aa;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        overflow: hidden;
+        background: var(--ink);
+        color: var(--cream);
+        font-family: Avenir Next, Avenir, Futura, Trebuchet MS, sans-serif;
+      }
+
+      main {
+        width: 100vw;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at 74% 20%, #43304f 0, var(--ink) 56%);
+      }
+
+      .scene-wrap {
+        position: relative;
+        width: min(100vw, 1600px);
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        background: var(--night);
+      }
+
+      svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .toolbar {
+        position: absolute;
+        right: 20px;
+        bottom: 18px;
+        display: flex;
+        gap: 8px;
+        z-index: 5;
+      }
+
+      .toolbar button {
+        display: grid;
+        width: 40px;
+        height: 40px;
+        place-items: center;
+        border: 1px solid rgba(247, 234, 216, 0.72);
+        border-radius: 50%;
+        background: rgba(32, 22, 49, 0.72);
+        color: var(--cream);
+        cursor: pointer;
+        font-size: 18px;
+        line-height: 1;
+        transition: background 160ms ease, transform 160ms ease;
+      }
+
+      .toolbar button:hover {
+        background: var(--teal);
+        transform: translateY(-2px);
+      }
+
+      .toolbar button:focus-visible {
+        outline: 3px solid var(--mustard);
+        outline-offset: 3px;
+      }
+
+      .leaf-sway-a { transform-origin: 89% 14%; animation: leafSwayA 7s ease-in-out infinite; }
+      .leaf-sway-b { transform-origin: 10% 88%; animation: leafSwayB 8s ease-in-out infinite; }
+      .leaf-sway-c { transform-origin: 75% 93%; animation: leafSwayA 10s ease-in-out infinite reverse; }
+      .float { animation: float 5s ease-in-out infinite; }
+      .float-late { animation: float 5s ease-in-out 1.2s infinite; }
+      .pointing-hand { transform-origin: 935px 450px; animation: point 4.8s ease-in-out infinite; }
+      .blink { transform-origin: center; animation: blink 6.5s linear infinite; }
+      .draw-1, .draw-2, .draw-3 { stroke-dasharray: 280; stroke-dashoffset: 280; animation: draw 2.7s cubic-bezier(.55,0,.2,1) forwards; }
+      .draw-2 { animation-delay: .35s; }
+      .draw-3 { animation-delay: .7s; }
+      .path-dot { animation: dotPulse 2.1s ease-in-out infinite; }
+      .dot-2 { animation-delay: .35s; }
+      .dot-3 { animation-delay: .7s; }
+      .pulse-ring { transform-origin: 1140px 403px; animation: pulse 2.6s ease-out infinite; }
+      .caption-in { opacity: 0; animation: captionIn .7s ease forwards; animation-delay: 1.1s; }
+      .caption-in-late { opacity: 0; animation: captionIn .7s ease forwards; animation-delay: 1.7s; }
+
+      .paused *, .paused *::before, .paused *::after { animation-play-state: paused !important; }
+      .restart * { animation: none !important; }
+
+      @keyframes leafSwayA { 0%, 100% { transform: rotate(-1deg) translateY(0); } 50% { transform: rotate(3deg) translateY(-6px); } }
+      @keyframes leafSwayB { 0%, 100% { transform: rotate(1deg); } 50% { transform: rotate(-3deg) translateY(8px); } }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes point { 0%, 100% { transform: rotate(0deg); } 46% { transform: rotate(-3deg) translate(-8px, -5px); } 58% { transform: rotate(1deg); } }
+      @keyframes blink { 0%, 46%, 48%, 100% { transform: scaleY(1); } 47% { transform: scaleY(.1); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes dotPulse { 0%, 100% { r: 9; opacity: .7; } 50% { r: 14; opacity: 1; } }
+      @keyframes pulse { 0% { transform: scale(.3); opacity: .85; } 100% { transform: scale(2.3); opacity: 0; } }
+      @keyframes captionIn { to { opacity: 1; transform: translateY(0); } }
+
+      @media (max-aspect-ratio: 16 / 10) {
+        .scene-wrap { width: 100vw; height: auto; }
+      }
+
+      @media (max-width: 620px) {
+        .toolbar { right: 12px; bottom: 12px; }
+        .toolbar button { width: 36px; height: 36px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="scene-wrap" id="scene" aria-label="Animated illustration explaining a probability field">
+        <svg viewBox="0 0 1440 900" role="img" aria-labelledby="scene-title scene-description">
+          <title id="scene-title">What if one price is not the whole story?</title>
+          <desc id="scene-description">A flat editorial illustration of an analyst surrounded by foliage, pointing at a branching probability field.</desc>
+
+          <rect width="1440" height="900" fill="#201631" />
+          <path d="M0 0H1440V178C1230 120 1130 212 938 140C728 62 645 208 462 145C286 83 140 180 0 123Z" fill="#4d3652" />
+          <path d="M0 138C192 77 251 196 406 154C570 109 629 25 823 102C1045 190 1194 85 1440 161V0H0Z" fill="#342743" />
+          <path d="M0 650C233 597 321 722 524 681C720 642 805 743 1010 684C1188 632 1285 691 1440 650V900H0Z" fill="#2b203b" />
+
+          <g class="leaf-sway-a" fill="#176f7c">
+            <path d="M1195 -80C1090 96 1117 236 1294 398C1284 240 1308 75 1438 -54Z" />
+            <path d="M1175 12C1240 44 1322 100 1396 201L1344 230C1282 128 1205 78 1147 60Z" fill="#2b9597" />
+            <path d="M1202 143L1398 162L1383 201L1200 188Z" fill="#51b4aa" opacity=".85" />
+            <path d="M1148 211L1351 254L1328 294L1128 249Z" fill="#51b4aa" opacity=".75" />
+          </g>
+          <g class="leaf-sway-c" fill="#2b9597">
+            <path d="M1262 522C1191 617 1228 784 1391 928H1092C1119 813 1139 677 1081 572Z" />
+            <path d="M1170 614L1389 833L1357 862L1141 657Z" fill="#176f7c" />
+            <path d="M1107 684L1307 762L1281 800L1085 725Z" fill="#51b4aa" />
+          </g>
+          <g class="leaf-sway-b" fill="#2b9597">
+            <path d="M-83 753C70 608 184 557 403 565C228 670 131 764 80 927H-70Z" />
+            <path d="M0 733C137 682 251 670 358 682L318 731C191 719 98 747 25 790Z" fill="#51b4aa" />
+            <path d="M28 822L243 737L257 780L44 863Z" fill="#176f7c" />
+          </g>
+
+          <g class="float" opacity=".94">
+            <circle cx="108" cy="146" r="13" fill="#f7ead8" />
+            <circle cx="108" cy="146" r="4" fill="#f4b943" />
+            <circle cx="328" cy="77" r="12" fill="#f7ead8" />
+          </g>
+          <g class="float-late">
+            <circle cx="1292" cy="458" r="12" fill="#f7ead8" />
+            <circle cx="1292" cy="458" r="4" fill="#f4b943" />
+            <circle cx="1184" cy="104" r="10" fill="#f7ead8" />
+          </g>
+
+          <g aria-label="Illustrated analyst">
+            <path d="M322 670C326 512 380 392 529 381C672 370 768 462 786 665L787 900H258Z" fill="#a15f76" />
+            <path d="M362 492C400 426 462 400 543 402C630 404 691 439 735 519L716 790H346Z" fill="#f4b943" />
+            <path d="M374 498C411 459 454 442 496 438V790H355Z" fill="#f9c756" />
+            <path d="M488 389H588V464C561 492 518 492 488 460Z" fill="#b86880" />
+            <ellipse cx="536" cy="337" rx="115" ry="139" fill="#be7185" />
+            <path d="M430 335C420 223 469 157 560 172C642 186 685 250 657 342C630 306 604 297 586 287C548 338 493 359 430 335Z" fill="#342743" />
+            <path d="M449 241C488 171 575 151 636 218C620 234 602 246 580 252C563 214 513 201 474 223Z" fill="#f4b943" />
+            <path d="M457 269C484 242 508 231 539 238C555 213 583 212 609 230L615 271C590 254 566 258 548 278C519 257 489 259 457 269Z" fill="#342743" />
+            <g fill="none" stroke="#f7ead8" stroke-width="7">
+              <circle cx="487" cy="330" r="34" />
+              <circle cx="577" cy="330" r="34" />
+              <path d="M521 330H543" />
+            </g>
+            <g class="blink" fill="#342743">
+              <ellipse cx="488" cy="332" rx="5" ry="8" />
+              <ellipse cx="576" cy="332" rx="5" ry="8" />
+            </g>
+            <path d="M512 385C531 400 552 400 570 383" fill="none" stroke="#342743" stroke-width="6" stroke-linecap="round" />
+            <path d="M467 438C437 500 421 580 429 678" fill="none" stroke="#b86880" stroke-width="43" stroke-linecap="round" />
+            <path d="M428 649C385 670 342 697 310 731" fill="none" stroke="#b86880" stroke-width="41" stroke-linecap="round" />
+            <path d="M318 724C292 720 270 733 267 751C264 770 283 784 305 779L345 762Z" fill="#be7185" />
+            <path d="M618 456C657 495 692 552 715 616" fill="none" stroke="#b86880" stroke-width="42" stroke-linecap="round" />
+            <path d="M702 606C734 631 768 653 803 661" fill="none" stroke="#b86880" stroke-width="38" stroke-linecap="round" />
+            <path d="M794 650C814 634 844 637 857 657C870 676 853 696 831 691L794 675Z" fill="#be7185" />
+          </g>
+
+          <g aria-label="Large illustrated hand" class="pointing-hand">
+            <path d="M1087 537C1072 460 1046 403 1019 345L952 208C940 182 951 159 972 151C993 143 1012 155 1027 177L1081 256L1044 137C1035 107 1046 85 1069 79C1092 73 1108 90 1118 113L1154 215L1139 100C1136 74 1150 56 1171 55C1196 53 1207 73 1211 98L1228 214L1231 116C1232 88 1248 72 1269 75C1291 78 1300 95 1297 122L1290 247L1316 177C1325 152 1345 143 1365 152C1384 161 1389 181 1381 204L1335 350C1314 418 1306 493 1323 572Z" fill="#c77e91" />
+            <path d="M1020 346C1055 353 1080 379 1092 413" fill="none" stroke="#9d596e" stroke-width="8" stroke-linecap="round" />
+            <path d="M1081 256C1102 276 1117 299 1127 325" fill="none" stroke="#9d596e" stroke-width="8" stroke-linecap="round" />
+            <path d="M1154 215C1167 239 1175 264 1178 289" fill="none" stroke="#9d596e" stroke-width="8" stroke-linecap="round" />
+            <path d="M1228 214C1236 238 1239 263 1238 287" fill="none" stroke="#9d596e" stroke-width="8" stroke-linecap="round" />
+          </g>
+
+          <g aria-label="Probability field" transform="translate(785 276)">
+            <path d="M0 363C71 300 126 244 212 196C294 150 365 128 451 127" fill="none" stroke="#f7ead8" stroke-width="8" stroke-linecap="round" opacity=".65" />
+            <path class="draw-1" d="M0 363C102 332 160 263 251 221C320 190 379 168 451 143" fill="none" stroke="#51b4aa" stroke-width="14" stroke-linecap="round" />
+            <path class="draw-2" d="M0 363C101 360 176 344 260 306C337 271 398 232 451 196" fill="none" stroke="#f4b943" stroke-width="14" stroke-linecap="round" />
+            <path class="draw-3" d="M0 363C94 394 181 421 267 415C344 410 398 387 451 350" fill="none" stroke="#c77e91" stroke-width="14" stroke-linecap="round" />
+            <circle cx="0" cy="363" r="20" fill="#f7ead8" />
+            <circle cx="0" cy="363" r="9" fill="#f4b943" />
+            <circle class="pulse-ring" cx="451" cy="127" r="21" fill="none" stroke="#f7ead8" stroke-width="5" />
+            <circle cx="451" cy="127" r="22" fill="#f7ead8" />
+            <circle cx="451" cy="127" r="9" fill="#176f7c" />
+            <circle class="path-dot" cx="210" cy="216" r="10" fill="#f7ead8" />
+            <circle class="path-dot dot-2" cx="275" cy="300" r="10" fill="#f7ead8" />
+            <circle class="path-dot dot-3" cx="242" cy="416" r="10" fill="#f7ead8" />
+            <g fill="#f7ead8" font-size="21" font-weight="700" letter-spacing="1.5">
+              <text x="-6" y="405">NOW</text>
+              <text x="319" y="94">UPSIDE</text>
+              <text x="332" y="224">BASE</text>
+              <text x="326" y="390">DOWNSIDE</text>
+            </g>
+          </g>
+
+          <g class="caption-in" transform="translate(804 122)">
+            <text x="0" y="0" fill="#f4b943" font-size="22" font-weight="800" letter-spacing="3">WHAT IF?</text>
+            <text x="0" y="52" fill="#f7ead8" font-size="46" font-weight="800">ONE PRICE IS NOT</text>
+            <text x="0" y="101" fill="#f7ead8" font-size="46" font-weight="800">THE WHOLE STORY.</text>
+          </g>
+          <g class="caption-in-late" transform="translate(810 765)">
+            <rect x="-18" y="-39" width="442" height="61" rx="30" fill="#f7ead8" opacity=".12" />
+            <text x="0" y="0" fill="#f7ead8" font-size="23" font-weight="700" letter-spacing="1.4">OBSERVE. UPDATE. SIZE.</text>
+          </g>
+
+          <g fill="#f7ead8" opacity=".78" font-size="18" font-weight="700" letter-spacing="2">
+            <text x="70" y="75">QUANT STORIES / 01</text>
+            <text x="70" y="108">ILLUSTRATED PROBABILITY</text>
+          </g>
+          <circle cx="736" cy="676" r="8" fill="#f4b943" />
+          <circle cx="750" cy="692" r="5" fill="#51b4aa" />
+          <circle cx="728" cy="701" r="5" fill="#c77e91" />
+        </svg>
+        <div class="toolbar" aria-label="Animation controls">
+          <button id="play-toggle" type="button" aria-label="Pause animation" title="Pause animation">II</button>
+          <button id="restart" type="button" aria-label="Restart animation" title="Restart animation">&#8635;</button>
+        </div>
+      </section>
+    </main>
+    <script>
+      const scene = document.getElementById('scene');
+      const toggle = document.getElementById('play-toggle');
+      const restart = document.getElementById('restart');
+
+      toggle.addEventListener('click', () => {
+        const paused = scene.classList.toggle('paused');
+        toggle.textContent = paused ? '>' : 'II';
+        toggle.setAttribute('aria-label', paused ? 'Play animation' : 'Pause animation');
+        toggle.title = paused ? 'Play animation' : 'Pause animation';
+      });
+
+      restart.addEventListener('click', () => {
+        scene.classList.remove('paused');
+        toggle.textContent = 'II';
+        toggle.setAttribute('aria-label', 'Pause animation');
+        toggle.title = 'Pause animation';
+        scene.classList.add('restart');
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => scene.classList.remove('restart'));
+        });
+      });
+    </script>
+  </body>
+</html>

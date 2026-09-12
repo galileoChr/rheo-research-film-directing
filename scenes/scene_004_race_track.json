@@ -1,0 +1,270 @@
+{
+  "scene": {
+    "id": "scene_004",
+    "name": "Motorcycle Track Test",
+    "fps": 24,
+    "duration_seconds": 14,
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "percentage": 100
+    }
+  },
+  "environment": {
+    "type": "open_stage",
+    "floor_size": 42,
+    "floor_color": [0.18, 0.24, 0.2],
+    "grid": false
+  },
+  "characters": [],
+  "track": {
+    "type": "closed_course",
+    "closed": true,
+    "width": 3.2,
+    "curve_resolution": 8,
+    "barriers": true,
+    "road_color": [0.045, 0.048, 0.048],
+    "points": [
+      [-8.0, -11.0, 0.02],
+      [-1.0, -12.5, 0.02],
+      [6.2, -10.7, 0.02],
+      [12.0, -6.5, 0.02],
+      [14.0, -0.4, 0.02],
+      [9.2, 2.8, 0.02],
+      [12.0, 7.4, 0.02],
+      [5.5, 11.8, 0.02],
+      [-1.8, 9.5, 0.02],
+      [-8.8, 12.0, 0.02],
+      [-13.0, 5.7, 0.02],
+      [-10.5, 0.2, 0.02],
+      [-14.0, -5.5, 0.02],
+      [-9.5, -9.5, 0.02]
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "bike_01",
+      "name": "Crimson_Sprint_Motorcycle",
+      "type": "motorcycle",
+      "color": [0.9, 0.04, 0.035],
+      "accent_color": [0.98, 0.78, 0.08],
+      "wheel_radius": 0.46,
+      "lane_offset": -0.35,
+      "start_progress": 0,
+      "start_time": 0,
+      "end_time": 14,
+      "laps": 1.16,
+      "lean_degrees": 24,
+      "key_interval_frames": 5
+    }
+  ],
+  "props": [
+    {
+      "id": "pit_wall",
+      "name": "Pit_Wall",
+      "primitive": "cube",
+      "position": [-2.0, -12.2, 0.35],
+      "rotation": [0, 0, 3],
+      "scale": [8.5, 0.25, 0.7],
+      "color": [0.65, 0.68, 0.68]
+    },
+    {
+      "id": "timing_tower_base",
+      "name": "Timing_Tower_Base",
+      "primitive": "cube",
+      "position": [-8.5, -13.0, 1.0],
+      "rotation": [0, 0, 0],
+      "scale": [1.2, 1.2, 2.0],
+      "color": [0.12, 0.13, 0.14]
+    },
+    {
+      "id": "timing_tower_screen",
+      "name": "Timing_Tower_Screen",
+      "primitive": "cube",
+      "position": [-8.5, -12.45, 2.35],
+      "rotation": [0, 0, 0],
+      "scale": [1.5, 0.12, 0.75],
+      "color": [0.08, 0.16, 0.28]
+    },
+    {
+      "id": "grandstand_left",
+      "name": "Grandstand_Left",
+      "primitive": "cube",
+      "position": [-14.6, 0.8, 0.75],
+      "rotation": [0, 0, -8],
+      "scale": [0.7, 6.0, 1.5],
+      "color": [0.28, 0.32, 0.36]
+    },
+    {
+      "id": "grandstand_top",
+      "name": "Grandstand_Top",
+      "primitive": "cube",
+      "position": [-14.95, 0.8, 1.65],
+      "rotation": [0, 0, -8],
+      "scale": [1.4, 6.2, 0.18],
+      "color": [0.42, 0.46, 0.5]
+    },
+    {
+      "id": "tire_stack_a",
+      "name": "Tire_Stack_A",
+      "primitive": "cylinder",
+      "position": [13.9, 1.6, 0.28],
+      "rotation": [0, 0, 0],
+      "scale": [0.8, 0.8, 0.56],
+      "color": [0.02, 0.02, 0.02]
+    },
+    {
+      "id": "tire_stack_b",
+      "name": "Tire_Stack_B",
+      "primitive": "cylinder",
+      "position": [13.4, 2.25, 0.28],
+      "rotation": [0, 0, 0],
+      "scale": [0.8, 0.8, 0.56],
+      "color": [0.02, 0.02, 0.02]
+    },
+    {
+      "id": "apex_cone_01",
+      "name": "Apex_Cone_01",
+      "primitive": "cone",
+      "position": [8.8, -5.6, 0.28],
+      "rotation": [0, 0, 0],
+      "scale": [0.45, 0.45, 0.56],
+      "color": [1.0, 0.24, 0.04]
+    },
+    {
+      "id": "apex_cone_02",
+      "name": "Apex_Cone_02",
+      "primitive": "cone",
+      "position": [7.4, 7.4, 0.28],
+      "rotation": [0, 0, 0],
+      "scale": [0.45, 0.45, 0.56],
+      "color": [1.0, 0.24, 0.04]
+    },
+    {
+      "id": "apex_cone_03",
+      "name": "Apex_Cone_03",
+      "primitive": "cone",
+      "position": [-9.6, 6.1, 0.28],
+      "rotation": [0, 0, 0],
+      "scale": [0.45, 0.45, 0.56],
+      "color": [1.0, 0.24, 0.04]
+    }
+  ],
+  "physics": {
+    "enabled": false
+  },
+  "camera": {
+    "name": "Race_Main_Camera",
+    "lens_mm": 32,
+    "start_position": [-3.0, -17.0, 4.0],
+    "target": [0.0, -7.0, 1.0]
+  },
+  "shots": [
+    {
+      "id": "shot_01_grid_launch",
+      "start_time": 0,
+      "end_time": 3.1,
+      "style": "handheld_arc",
+      "arc_strength": 0.5,
+      "start_position": [-4.8, -15.4, 2.1],
+      "end_position": [-1.2, -13.5, 1.6],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.8],
+      "camera": {
+        "name": "Shot_01_Grid_Launch_Camera",
+        "lens_mm": 30
+      },
+      "handheld": {
+        "amount": 0.035,
+        "aim_amount": 0.025,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_02_low_apex_pass",
+      "start_time": 3.1,
+      "end_time": 6.2,
+      "style": "handheld_arc",
+      "arc_strength": -0.35,
+      "start_position": [8.6, -6.9, 0.86],
+      "end_position": [10.5, -3.1, 1.0],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.75],
+      "camera": {
+        "name": "Shot_02_Low_Apex_Camera",
+        "lens_mm": 42
+      },
+      "handheld": {
+        "amount": 0.025,
+        "aim_amount": 0.018,
+        "interval_frames": 5
+      }
+    },
+    {
+      "id": "shot_03_overhead_track_read",
+      "start_time": 6.2,
+      "end_time": 9.4,
+      "style": "handheld_arc",
+      "arc_strength": 0.9,
+      "start_position": [2.0, -1.0, 10.2],
+      "end_position": [-5.5, 3.2, 9.2],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.55],
+      "camera": {
+        "name": "Shot_03_Overhead_Camera",
+        "lens_mm": 24
+      },
+      "handheld": {
+        "amount": 0.018,
+        "aim_amount": 0.012,
+        "interval_frames": 8
+      }
+    },
+    {
+      "id": "shot_04_trackside_pan",
+      "start_time": 9.4,
+      "end_time": 11.9,
+      "style": "handheld_arc",
+      "arc_strength": -0.48,
+      "start_position": [-14.2, 2.4, 1.35],
+      "end_position": [-13.5, -3.8, 1.42],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.78],
+      "camera": {
+        "name": "Shot_04_Trackside_Pan_Camera",
+        "lens_mm": 55
+      },
+      "handheld": {
+        "amount": 0.026,
+        "aim_amount": 0.02,
+        "interval_frames": 6
+      }
+    },
+    {
+      "id": "shot_05_finish_push",
+      "start_time": 11.9,
+      "end_time": 14,
+      "style": "handheld_arc",
+      "arc_strength": 0.25,
+      "start_position": [-2.5, -14.3, 1.6],
+      "end_position": [1.7, -12.8, 1.25],
+      "target": "bike_01",
+      "end_target": "bike_01",
+      "target_offset": [0, 0, 0.78],
+      "camera": {
+        "name": "Shot_05_Finish_Push_Camera",
+        "lens_mm": 48
+      },
+      "handheld": {
+        "amount": 0.03,
+        "aim_amount": 0.022,
+        "interval_frames": 5
+      }
+    }
+  ],
+  "events": []
+}

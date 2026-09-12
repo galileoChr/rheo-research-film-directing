@@ -1,0 +1,17 @@
+.DS_Store
+*.pyc
+__pycache__/
+
+output/*
+!output/.gitkeep
+
+*.blend1
+*.blend2
+*.log
+
+# Local source-model downloads and extracted imports.
+/Race+Track.zip
+/Hondagoldwing.obj
+/Hondagoldwing.mtl
+/BSA Bantam D1 1948 free 3D model/
+/assets/imported/
