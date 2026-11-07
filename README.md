@@ -1,5 +1,7 @@
 # AI Film Engine Prototype
 
+For filmmaking principles, the reusable directing skill, and the next creative development scope, see [Directing scope](docs/directing-scope.md) and [Direct short films](skills/direct-short-films/SKILL.md).
+
 This repository is the first working prototype of an AI-assisted cinematic previs pipeline. It turns a structured, human-readable scene JSON file into an animated Blender scene that can be opened, adjusted, saved, and rendered from the terminal.
 
 No external AI services, Seedance integration, MCP, facial tracking, or mocap are included yet. Milestone 1 is deliberately focused on proving:

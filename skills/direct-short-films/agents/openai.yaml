@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Short Films"
+  short_description: "Story, lighting, pacing, sound, and film review"
+  default_prompt: "Use $direct-short-films to develop or review this short film, connecting story intent to performance, lighting, camera, pacing, sound, and the ending."
