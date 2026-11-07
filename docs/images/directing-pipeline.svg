@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="680" viewBox="0 0 1440 680" role="img" aria-labelledby="title desc">
+  <title id="title">Rheo: from a directing decision to an editable film preview</title>
+  <desc id="desc">Four stages: choose the story beat, describe the scene in JSON, stage and light it in Blender, then render and review. A return arrow shows revision of timing, framing, lighting, and blocking. Sound and AI integration are future development.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#152a35"/><stop offset="1" stop-color="#101b28"/></linearGradient>
+    <linearGradient id="beam" x2="0.4" y2="1"><stop stop-color="#f8ce85" stop-opacity=".4"/><stop offset="1" stop-color="#f8ce85" stop-opacity="0"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L8 5L1 9" fill="none" stroke="#7bd1c6" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="1440" height="680" rx="24" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="62" fill="#80d3c7" font-size="17" font-weight="700" letter-spacing="4">RHEO / FILM DIRECTING RESEARCH</text>
+    <text x="56" y="124" fill="#faf0dd" font-size="44" font-weight="700">Make a choice. Watch it. Make it better.</text>
+    <text x="56" y="164" fill="#b2c2ca" font-size="21">A controllable 3D rehearsal space for story, staging, light, and rhythm.</text>
+    <g fill="#1d3240" stroke="#38505e">
+      <rect x="56" y="206" width="300" height="306" rx="16"/>
+      <rect x="398" y="206" width="300" height="306" rx="16"/>
+      <rect x="740" y="206" width="300" height="306" rx="16"/>
+      <rect x="1082" y="206" width="300" height="306" rx="16"/>
+    </g>
+    <g fill="#80d3c7" font-size="14" font-weight="700" letter-spacing="2">
+      <text x="80" y="239">01 / INTENT</text><text x="422" y="239">02 / SCENE JSON</text>
+      <text x="764" y="239">03 / BLENDER</text><text x="1106" y="239">04 / PREVIEW</text>
+    </g>
+    <rect x="92" y="268" width="226" height="141" rx="8" fill="#f4e8d2"/>
+    <path d="M115 294H211M115 307H288" stroke="#afaa9d" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="136" cy="348" r="16" fill="#cb775c"/>
+    <path d="M112 387V377Q136 350 160 377V387" fill="#cb775c"/>
+    <path d="M177 355H237M227 345L240 355L227 365" stroke="#42635e" stroke-width="4" fill="none"/>
+    <path d="M260 332L281 348L275 378H247L241 348Z" fill="#42635e"/>
+    <text x="80" y="448" fill="#faf0dd" font-size="25" font-weight="700">Direct the beat</text>
+    <text x="80" y="479" fill="#b2c2ca" font-size="17">What changes for the viewer?</text>
+    <rect x="422" y="268" width="252" height="141" rx="8" fill="#101f2b"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="17">
+      <text x="440" y="294" fill="#edc58b">{</text>
+      <text x="456" y="321" fill="#80d3c7">scene · characters</text>
+      <text x="456" y="349" fill="#80d3c7">shots · lighting</text>
+      <text x="456" y="377" fill="#80d3c7">events · timing</text>
+      <text x="440" y="399" fill="#edc58b">}</text>
+    </g>
+    <text x="422" y="448" fill="#faf0dd" font-size="25" font-weight="700">Describe the scene</text>
+    <text x="422" y="479" fill="#b2c2ca" font-size="17">Editable, timed instructions.</text>
+    <path d="M767 374L886 316L1015 370L898 418Z" fill="#294858" stroke="#527484"/>
+    <g stroke="#527484" stroke-width="1" opacity=".6">
+      <path d="M800 386L917 329M835 401L950 343M803 356L931 403M843 336L975 386"/>
+    </g>
+    <path d="M952 266L833 397L1006 396Z" fill="url(#beam)"/>
+    <circle cx="905" cy="328" r="14" fill="#efc68a"/>
+    <path d="M890 345Q905 337 920 345V381Q906 392 890 381Z" fill="#d29a61"/>
+    <circle cx="963" cy="276" r="10" fill="#f8dca5"/>
+    <g fill="#80d3c7" stroke="#80d3c7" stroke-width="3">
+      <rect x="784" y="307" width="35" height="23" rx="3"/>
+      <path d="M820 313L834 304V331L820 323Z"/>
+      <path d="M802 331V352M802 345L790 362M802 345L814 362" fill="none"/>
+    </g>
+    <path d="M834 317L881 339L884 371Z" fill="none" stroke="#80d3c7" stroke-dasharray="4 5" opacity=".65"/>
+    <text x="764" y="448" fill="#faf0dd" font-size="25" font-weight="700">Stage and light</text>
+    <text x="764" y="479" fill="#b2c2ca" font-size="17">Blocking, lenses, and motion.</text>
+    <rect x="1106" y="268" width="252" height="112" rx="7" fill="#101f2b" stroke="#527484"/>
+    <path d="M1115 363L1180 300L1242 363L1294 317L1349 363Z" fill="#355562"/>
+    <circle cx="1317" cy="291" r="11" fill="#efc68a"/>
+    <circle cx="1232" cy="322" r="25" fill="#f4e8d2"/>
+    <path d="M1226 309L1245 322L1226 335Z" fill="#19323d"/>
+    <rect x="1106" y="392" width="73" height="17" rx="3" fill="#80d3c7"/>
+    <rect x="1185" y="392" width="109" height="17" rx="3" fill="#efc68a"/>
+    <rect x="1300" y="392" width="58" height="17" rx="3" fill="#c88370"/>
+    <path d="M1234 387V415" stroke="#fff5e5" stroke-width="3"/>
+    <text x="1106" y="448" fill="#faf0dd" font-size="25" font-weight="700">Render and review</text>
+    <text x="1106" y="479" fill="#b2c2ca" font-size="17">Watch the sequence in time.</text>
+    <g stroke="#80d3c7" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M364 354H389"/><path d="M706 354H731"/><path d="M1048 354H1073"/>
+      <path d="M1232 525V553Q1232 568 1217 568H221Q206 568 206 553V527"/>
+    </g>
+    <rect x="434" y="549" width="572" height="37" rx="18" fill="#152732"/>
+    <text x="720" y="574" text-anchor="middle" fill="#80d3c7" font-size="18">Revise the timing, framing, lighting, and blocking</text>
+    <path d="M56 611H1382" stroke="#38505e"/>
+    <text x="56" y="646" fill="#b2c2ca" font-size="17">NOW: scene JSON → editable Blender scene → silent preview</text>
+    <text x="1382" y="646" text-anchor="end" fill="#edc58b" font-size="17">NEXT: sound + richer performance + AI integration</text>
+  </g>
+</svg>
